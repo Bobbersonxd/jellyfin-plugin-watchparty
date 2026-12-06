@@ -93,3 +93,7 @@ python3 dev/fake-player.py          # a fake remote-controllable "TV" that logs 
 ```
 
 **Releasing:** push a tag such as `v1.0.0`. GitHub Actions tests and builds the plugin, attaches the zip to a release, and updates `manifest.json`, so servers see the update in their Catalog.
+
+## Licence
+
+GPL-3.0. See [LICENSE](LICENSE). Watch Party builds on Jellyfin's own libraries, which are GPL, so the plugin is GPL too.
