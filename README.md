@@ -1,6 +1,20 @@
+<p align="center">
+  <img src="docs/readme/header.png" alt="Watch Party for Jellyfin: your Discord votes, the movie obeys" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Bobbersonxd/jellyfin-plugin-watchparty/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Bobbersonxd/jellyfin-plugin-watchparty?color=aa5cc3&labelColor=101026"></a>
+  <img alt="Jellyfin 10.11" src="https://img.shields.io/badge/Jellyfin-10.11-00a4dc?labelColor=101026">
+  <img alt="Windows, Linux, macOS, Docker" src="https://img.shields.io/badge/runs%20on-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20Docker-aa5cc3?labelColor=101026">
+</p>
+
 # Watch Party for Jellyfin
 
 Let your Discord watch party run the movie night. Friends nominate titles and vote on what to watch, then vote to pause, resume, skip or stop the screen everyone is watching.
+
+<p align="center">
+  <img src="docs/readme/how-it-works.png" alt="1. Friends vote in chat with /nominate and /pick. 2. The plugin inside Jellyfin counts the votes. 3. The host screen plays, pauses, skips or stops." width="100%">
+</p>
 
 - **Runs entirely inside Jellyfin.** The plugin brings its own Discord bot, so there's no separate program, tunnel, port forwarding or HTTPS setup. It works the same on Windows, Linux, macOS and Docker.
 - **Outbound only.** The bot connects out to Discord, the way a browser does, so your server never has to be reachable from the internet.

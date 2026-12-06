@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440">
+<rect width="1600" height="440" fill="#101026"/>
+<marker id="a" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#aa5cc3"/></marker>
+<g font-family="Noto Sans" text-anchor="middle">
+  <rect x="40" y="30" width="460" height="380" rx="24" fill="#1a1838" stroke="#3b3466" stroke-width="2"/>
+  <text x="270" y="88" font-size="32" font-weight="800" fill="#fff">1. Friends vote in chat</text>
+  <g text-anchor="start" font-size="20" font-family="DejaVu Sans Mono">
+    <rect x="80" y="125" width="380" height="44" rx="10" fill="#232338"/><text x="100" y="154" fill="#c9b8ff">/nominate <tspan fill="#9e93c0">The Big Heist</tspan></text>
+    <rect x="80" y="181" width="380" height="44" rx="10" fill="#232338"/><text x="100" y="210" fill="#c9b8ff">/nominate <tspan fill="#9e93c0">Space Cats</tspan></text>
+    <rect x="80" y="237" width="380" height="44" rx="10" fill="#232338"/><text x="100" y="266" fill="#c9b8ff">/pick</text>
+  </g>
+  <text x="270" y="345" font-size="21" fill="#9e93c0">Titles autocomplete from your</text>
+  <text x="270" y="373" font-size="21" fill="#9e93c0">library. Most votes wins.</text>
+
+  <rect x="570" y="30" width="460" height="380" rx="24" fill="#1a1838" stroke="#3b3466" stroke-width="2"/>
+  <text x="800" y="88" font-size="32" font-weight="800" fill="#fff">2. The plugin counts</text>
+  <rect x="690" y="130" width="220" height="150" rx="16" fill="#232338" stroke="#aa5cc3" stroke-width="3"/>
+  <text x="800" y="190" font-size="24" font-weight="700" fill="#fff">Watch Party</text>
+  <text x="800" y="225" font-size="19" fill="#9e93c0">inside Jellyfin</text>
+  <text x="800" y="258" font-size="19" fill="#5fd38d">bot connected ●</text>
+  <text x="800" y="345" font-size="21" fill="#9e93c0">Its own bot connects out to Discord:</text>
+  <text x="800" y="373" font-size="21" fill="#9e93c0">no tunnel, no open ports</text>
+
+  <rect x="1100" y="30" width="460" height="380" rx="24" fill="#1a1838" stroke="#3b3466" stroke-width="2"/>
+  <text x="1330" y="88" font-size="32" font-weight="800" fill="#fff">3. The screen obeys</text>
+  <rect x="1200" y="125" width="260" height="150" rx="12" fill="#0a0a18" stroke="#3b3466" stroke-width="5"/>
+  <rect x="1210" y="135" width="240" height="130" rx="6" fill="#241a44"/>
+  <path d="M1312 172 l44 28 l-44 28z" fill="#fff" fill-opacity="0.9"/>
+  <rect x="1310" y="275" width="40" height="16" fill="#3b3466"/>
+  <text x="1330" y="345" font-size="21" fill="#9e93c0">Play, pause, skip or stop on</text>
+  <text x="1330" y="373" font-size="21" fill="#9e93c0">the host player everyone watches</text>
+  <path d="M506 220 h52" stroke="#aa5cc3" stroke-width="5" marker-end="url(#a)"/>
+  <path d="M1036 220 h52" stroke="#aa5cc3" stroke-width="5" marker-end="url(#a)"/>
+</g>
+</svg>
